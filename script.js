@@ -17,6 +17,7 @@ function toggleSecretMessage() {
     else {
         secretInfos.style.display = 'none';
         button.innerHTML = '<i class="fa-solid fa-lock"></i>';
+        button.style.backgroundColor = 'pink';
     }
 }
 
